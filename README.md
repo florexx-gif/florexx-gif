@@ -21,7 +21,7 @@
 
 ## Стек
 
-**1С-Битрикс** · PHP · HTML5 · CSS3 · JavaScript · jQuery · Figma · Яндекс Метрика · SQL
+**1С-Битрикс** · PHP · HTML5 · CSS3 · JavaScript · jQuery · Figma · SQL
 
 Также работала с WordPress, OpenCart, Joomla, ModX, CS-Cart
 
@@ -29,7 +29,7 @@
 
 - Шаблоны и инфоблоки 1С-Битрикс (управляемый контент из админки)
 - Адаптивная вёрстка из Figma (Flexbox, Grid, интеграция в существующие шаблоны)
-- Формы, Яндекс Метрика, базовое SEO
+- Формы, аналитика, базовое SEO
 - Легаси: разбор чужого кода, баги, перенос логики в шаблоны
 - Производительность: убираю лишнее, ускоряю загрузку
 
@@ -43,10 +43,9 @@
 
 Три примера подхода к реальным задачам — можно открыть и потыкать. Бренды, тексты и цифры вымышлены, публичные версии написаны с нуля.
 
-| 1С-Битрикс · инфоблоки | Вёрстка · HTML + CSS | Интерактив · jQuery |
-| :--- | :--- | :--- |
-| **[Лаборатория «Проба»](https://florexx-gif.github.io/demo/case-service/)**<br><br>Страница услуг на управляемых шаблонах: свойства инфоблоков, карточки услуг, форма и учебные макеты админки. | **[Аудит скорости сайта](https://florexx-gif.github.io/demo/service-card/)**<br><br>Лендинг для вымышленной студии «Быстро»: оффер, этапы, стоимость, FAQ на `<details>` и адаптив от 320 px. Без JavaScript. | **[Калькулятор сметы](https://florexx-gif.github.io/demo/calculator/)**<br><br>Мини-приложение на jQuery: выбираешь тип задачи, объём и опции — сумма и срок пересчитываются сразу. |
-| [Открыть демо →](https://florexx-gif.github.io/demo/case-service/) | [Открыть демо →](https://florexx-gif.github.io/demo/service-card/) | [Открыть демо →](https://florexx-gif.github.io/demo/calculator/) |
+- [Лаборатория «Проба»](https://florexx-gif.github.io/demo/case-service/) — 1С-Битрикс, инфоблоки, макеты админки
+- [Аудит скорости](https://florexx-gif.github.io/demo/service-card/) — адаптивный лендинг без JS
+- [Калькулятор сметы](https://florexx-gif.github.io/demo/calculator/) — интерактив на jQuery
 
 ## На связи
 
