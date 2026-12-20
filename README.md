@@ -23,7 +23,7 @@
 
 **1С-Битрикс** · PHP · HTML5 · CSS3 · JavaScript · jQuery · Figma · SQL
 
-Также работала с WordPress, OpenCart, Joomla, ModX, CS-Cart
+Также работала с WordPress, OpenCart, Joomla, ModX, CS-Cart и другими
 
 **AI в работе:** локальные LLM (Qwen через Basalt) + AI-ассистенты — разбор чужого кода, черновики, ревью и типовые задачи; результат всегда проверяю сама. Публичное портфолио и демо собраны за два дня в таком AI-assisted workflow.
 
