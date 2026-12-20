@@ -34,11 +34,10 @@
 - Формы, аналитика, базовое SEO
 - Легаси: разбор чужого кода, баги, перенос логики в шаблоны
 - Производительность: убираю лишнее, ускоряю загрузку
-- **AI в работе:** локальные LLM (Qwen через Basalt) + AI-ассистенты — разбор чужого кода, черновики, ревью и типовые задачи; результат всегда проверяю сама.
 
 ## Код 1С-Битрикс
 
-**[bitrix-custom-template-demo](https://github.com/florexx-gif/bitrix-custom-template-demo)** — кастомные шаблоны `bitrix:news.detail` и `bitrix:news.list`: разводящая страница услуг и FAQ-аккордеон в футере. `result_modifier.php` готовит данные, `template.php` только выводит. Обезличенный реальный проект.
+**[bitrix-custom-template-demo](https://github.com/florexx-gif/bitrix-custom-template-demo)** — кастомные шаблоны `bitrix:news.detail` и `bitrix:news.list`: шаблон страницы услуг и FAQ-аккордеон в футере. `result_modifier.php` готовит данные, `template.php` только выводит. Обезличенный реальный проект.
 
 ## Опыт под NDA
 
