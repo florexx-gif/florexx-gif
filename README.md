@@ -8,6 +8,8 @@
   <a href="https://florexx-gif.github.io/"><img src="https://img.shields.io/badge/ПОРТФОЛИО-florexx--gif.github.io-ff7089?style=for-the-badge&labelColor=151c21" alt="Открыть портфолио"></a>
   &nbsp;
   <a href="https://t.me/kseniiaovcharova"><img src="https://img.shields.io/badge/TELEGRAM-@kseniiaovcharova-46c8b2?style=for-the-badge&labelColor=151c21" alt="Написать в Telegram"></a>
+  &nbsp;
+  <a href="mailto:ovcharovaksenija@yandex.ru"><img src="https://img.shields.io/badge/EMAIL-ovcharovaksenija%40yandex.ru-ff7089?style=for-the-badge&labelColor=151c21" alt="Написать на email"></a>
 </p>
 
 ## Привет, я Ксения 👋
