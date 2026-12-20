@@ -9,7 +9,7 @@
   &nbsp;
   <a href="https://t.me/kseniiaovcharova"><img src="https://img.shields.io/badge/TELEGRAM-@kseniiaovcharova-46c8b2?style=for-the-badge&labelColor=151c21" alt="Написать в Telegram"></a>
   &nbsp;
-  <a href="mailto:ovcharovaksenija@yandex.ru"><img src="https://img.shields.io/badge/EMAIL-ovcharovaksenija%40yandex.ru-ff7089?style=for-the-badge&labelColor=151c21" alt="Написать на email"></a>
+  <a href="mailto:ovcharovaksenija@yandex.ru"><img src="https://img.shields.io/badge/EMAIL-ovcharovaksenija%40yandex.ru-3b82f6?style=for-the-badge&labelColor=151c21" alt="Написать на email"></a>
 </p>
 
 ## Привет, я Ксения 👋
